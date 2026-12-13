@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilar GNU APL 2.0 (tarball oficial)
+        run: |
+          curl -sL -o /tmp/apl-2.0.tar.gz \
+            https://ftp.gnu.org/gnu/apl/apl-2.0.tar.gz
+          tar xzf /tmp/apl-2.0.tar.gz -C /tmp --no-same-owner
+          cd /tmp/apl-2.0
+          ./configure --prefix="$HOME/apl-ara396" \
+            --disable-dependency-tracking
+          make -j"$(nproc)"
+          make install
+          "$HOME/apl-ara396/bin/apl" --version
+      - name: Testes
+        run: |
+          chmod +x bin/ara396
+          ./bin/ara396 --version
+          sh tests/testes.sh
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara396 grafico > assets/grafico.svg
+          git diff --exit-code assets/grafico.svg
