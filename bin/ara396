@@ -1,0 +1,30 @@
+#!/bin/sh
+# ARA 396 — Análise harmônica e wavelets em APL.
+# Localiza o GNU APL: $APL_BIN, ~/apl-ara396/bin/apl,
+# ./apl/bin/apl ou "apl" do PATH.
+# Roda o interpretador num diretório temporário para o GNU APL
+# não deixar um .apl.history vazio no diretório corrente.
+set -eu
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+if [ -n "${APL_BIN:-}" ]; then
+    APL=$APL_BIN
+elif [ -n "${HOME:-}" ] && [ -x "$HOME/apl-ara396/bin/apl" ]; then
+    APL=$HOME/apl-ara396/bin/apl
+elif [ -x /home/hatch/apl-ara396/bin/apl ]; then
+    APL=/home/hatch/apl-ara396/bin/apl
+elif [ -x "$DIR/apl/bin/apl" ]; then
+    APL=$DIR/apl/bin/apl
+else
+    APL=apl
+fi
+TMP=$(mktemp -d "${TMPDIR:-/tmp}/ara396.XXXXXX" 2>/dev/null || echo .)
+cd "$TMP"
+set +e
+"$APL" --script --noSV -f "$DIR/src/ara396.apl" -- "$@"
+STATUS=$?
+set -e
+cd /
+if [ "$TMP" != "." ]; then
+    rm -rf "$TMP"
+fi
+exit $STATUS
