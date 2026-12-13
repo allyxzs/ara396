@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="220" viewBox="0 0 820 220">
+  <rect width="820" height="220" fill="#f1e7d0"/>
+  <rect x="14" y="14" width="792" height="192" fill="none" stroke="#6b4a2f" stroke-width="3"/>
+  <rect x="22" y="22" width="776" height="176" fill="none" stroke="#a98a5f" stroke-width="1"/>
+  <!-- faixa tecida superior: xadrez de fios -->
+  <g>
+    <rect x="246" y="34" width="16" height="10" fill="#2f4858"/><rect x="262" y="34" width="16" height="10" fill="#9c3d2e"/><rect x="278" y="34" width="16" height="10" fill="#c98a2d"/><rect x="294" y="34" width="16" height="10" fill="#5a6b48"/><rect x="310" y="34" width="16" height="10" fill="#2f4858"/><rect x="326" y="34" width="16" height="10" fill="#9c3d2e"/><rect x="342" y="34" width="16" height="10" fill="#c98a2d"/><rect x="358" y="34" width="16" height="10" fill="#5a6b48"/><rect x="374" y="34" width="16" height="10" fill="#2f4858"/><rect x="390" y="34" width="16" height="10" fill="#9c3d2e"/><rect x="406" y="34" width="16" height="10" fill="#c98a2d"/><rect x="422" y="34" width="16" height="10" fill="#5a6b48"/><rect x="438" y="34" width="16" height="10" fill="#2f4858"/><rect x="454" y="34" width="16" height="10" fill="#9c3d2e"/><rect x="470" y="34" width="16" height="10" fill="#c98a2d"/><rect x="486" y="34" width="16" height="10" fill="#5a6b48"/><rect x="502" y="34" width="16" height="10" fill="#2f4858"/><rect x="518" y="34" width="16" height="10" fill="#9c3d2e"/><rect x="534" y="34" width="16" height="10" fill="#c98a2d"/><rect x="550" y="34" width="16" height="10" fill="#5a6b48"/>
+    <rect x="246" y="44" width="16" height="10" fill="#c98a2d"/><rect x="262" y="44" width="16" height="10" fill="#5a6b48"/><rect x="278" y="44" width="16" height="10" fill="#2f4858"/><rect x="294" y="44" width="16" height="10" fill="#9c3d2e"/><rect x="310" y="44" width="16" height="10" fill="#c98a2d"/><rect x="326" y="44" width="16" height="10" fill="#5a6b48"/><rect x="342" y="44" width="16" height="10" fill="#2f4858"/><rect x="358" y="44" width="16" height="10" fill="#9c3d2e"/><rect x="374" y="44" width="16" height="10" fill="#c98a2d"/><rect x="390" y="44" width="16" height="10" fill="#5a6b48"/><rect x="406" y="44" width="16" height="10" fill="#2f4858"/><rect x="422" y="44" width="16" height="10" fill="#9c3d2e"/><rect x="438" y="44" width="16" height="10" fill="#c98a2d"/><rect x="454" y="44" width="16" height="10" fill="#5a6b48"/><rect x="470" y="44" width="16" height="10" fill="#2f4858"/><rect x="486" y="44" width="16" height="10" fill="#9c3d2e"/><rect x="502" y="44" width="16" height="10" fill="#c98a2d"/><rect x="518" y="44" width="16" height="10" fill="#5a6b48"/><rect x="534" y="44" width="16" height="10" fill="#2f4858"/><rect x="550" y="44" width="16" height="10" fill="#9c3d2e"/>
+  </g>
+  <!-- urdidura à esquerda: fios verticais com trama tracejada por cima/por baixo -->
+  <g stroke="#8a6d4b" stroke-width="2">
+    <line x1="64" y1="62" x2="64" y2="158"/><line x1="80" y1="62" x2="80" y2="158"/><line x1="96" y1="62" x2="96" y2="158"/><line x1="112" y1="62" x2="112" y2="158"/><line x1="128" y1="62" x2="128" y2="158"/><line x1="144" y1="62" x2="144" y2="158"/><line x1="160" y1="62" x2="160" y2="158"/>
+  </g>
+  <g stroke-width="6">
+    <line x1="56" y1="76" x2="168" y2="76" stroke="#9c3d2e" stroke-dasharray="14 18"/>
+    <line x1="56" y1="94" x2="168" y2="94" stroke="#2f4858" stroke-dasharray="14 18" stroke-dashoffset="16"/>
+    <line x1="56" y1="112" x2="168" y2="112" stroke="#c98a2d" stroke-dasharray="14 18"/>
+    <line x1="56" y1="130" x2="168" y2="130" stroke="#5a6b48" stroke-dasharray="14 18" stroke-dashoffset="16"/>
+    <line x1="56" y1="148" x2="168" y2="148" stroke="#9c3d2e" stroke-dasharray="14 18"/>
+  </g>
+  <rect x="52" y="56" width="120" height="8" fill="#6b4a2f"/>
+  <rect x="52" y="156" width="120" height="8" fill="#6b4a2f"/>
+  <!-- wavelet de Haar desenhada como fio à direita -->
+  <g stroke="#8a6d4b" stroke-width="2">
+    <line x1="660" y1="62" x2="660" y2="158"/><line x1="676" y1="62" x2="676" y2="158"/><line x1="692" y1="62" x2="692" y2="158"/><line x1="708" y1="62" x2="708" y2="158"/><line x1="724" y1="62" x2="724" y2="158"/><line x1="740" y1="62" x2="740" y2="158"/><line x1="756" y1="62" x2="756" y2="158"/>
+  </g>
+  <line x1="648" y1="110" x2="772" y2="110" stroke="#a98a5f" stroke-width="1"/>
+  <polyline points="652,110 652,76 710,76 710,144 768,144 768,110" fill="none" stroke="#9c3d2e" stroke-width="5"/>
+  <rect x="648" y="56" width="120" height="8" fill="#6b4a2f"/>
+  <rect x="648" y="156" width="120" height="8" fill="#6b4a2f"/>
+  <text x="410" y="104" text-anchor="middle" font-family="Georgia,serif" font-size="54" fill="#3a2c1c">ARA 396</text>
+  <text x="410" y="138" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#3a2c1c">Análise harmônica e wavelets</text>
+  <text x="410" y="168" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="17" fill="#6b4a2f">O sinal, fio a fio</text>
+  <text x="410" y="192" text-anchor="middle" font-family="Georgia,serif" font-size="12" letter-spacing="3" fill="#9c3d2e">TEAR DE TECELAGEM · APL</text>
+</svg>
